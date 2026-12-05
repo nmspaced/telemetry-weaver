@@ -42,7 +42,7 @@
         "symfony/http-kernel": "^8.1.11"
     },
     "require-dev": {
-        "carthage-software/mago": "1.61.0",
+        "carthage-software/mago": "1.62.0",
         "doctrine/dbal": "^4",
         "ergebnis/composer-normalize": "^2.53",
         "friendsofphp/php-cs-fixer": "^3.95",
